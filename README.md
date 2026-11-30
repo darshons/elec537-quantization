@@ -11,7 +11,6 @@ YOLO26n on a Raspberry Pi with the camera, then post-training quantization (Lite
 | `bonus.py` | L1 unstructured pruning of every Conv2d layer, saves the pruned model |
 | `run_pruned.sh` | exports the pruned model to LiteRT, runs it on the Pi, pulls results back |
 | `*_result.txt` | raw evaluation output for each model |
-
 | `val_images/` | the 31 validation photos (8 book, 8 cell phone, 8 cup, 7 orange) |
 | `detection_frames/` | example live detections on the Pi |
 | `screenshots/` | Pi terminal output for inference time, CPU utilization and model size |
